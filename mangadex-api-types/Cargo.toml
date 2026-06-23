@@ -6,7 +6,7 @@ authors = ["tonymushah <tonymushahdev06@yahoo.com>"]
 description = "Types for mangadex-api"
 license = "MIT OR Apache-2.0"
 rust-version.workspace = true
-repository = "https://github.com/tonymushah/mangadex-api"
+repository.workspace = true
 keywords = ["mangadex", "types-bindings"]
 
 [dev-dependencies]

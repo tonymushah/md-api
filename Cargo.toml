@@ -72,3 +72,4 @@ version = "4"
 [workspace.package]
 edition = "2024"
 rust-version = "1.92"
+repository = "https://codeberg.org/tonymushah/mangadex-api"

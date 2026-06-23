@@ -6,7 +6,7 @@ description = "A collection input types for mangadex-api"
 edition.workspace = true
 rust-version.workspace = true
 license = "MIT OR Apache-2.0"
-repository = "https://github.com/tonymushah/mangadex-api"
+repository.workspace = true
 
 [dependencies]
 serde.workspace = true
