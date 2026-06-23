@@ -5,7 +5,7 @@ version = "1.1.0"
 authors = ["tonymushah <tonymushahdev06@yahoo.com>"]
 description = "Response structs and helpers for mangadex-api"
 license = "MIT OR Apache-2.0"
-repository = "https://github.com/tonymushah/mangadex-api"
+repository.workspace = true
 keywords = ["mangadex", "response-schemas"]
 
 [dev-dependencies]
