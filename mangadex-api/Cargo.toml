@@ -14,7 +14,7 @@ keywords = [
 rust-version.workspace = true
 categories = ["api-bindings"]
 license = "MIT OR Apache-2.0"
-repository = "https://github.com/tonymushah/mangadex-api"
+repository.workspace = true
 
 [package.metadata.docs.rs]
 rustdoc-args = ["--document-private-items"]
